@@ -1,14 +1,15 @@
 <script setup>
+import { RouterView } from 'vue-router';
+import Navegacion from './components/Navegacion.vue';
 
 </script>
 
+
+
 <template>
-  <div>
-    
-  </div>
-  
+  <Navegacion></Navegacion>
+  <RouterView></RouterView>
 </template>
 
-<style scoped>
 
-</style>
+
